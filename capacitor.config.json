@@ -1,0 +1,6 @@
+{
+  "appId": "com.pixelforge.studio",
+  "appName": "PixelForge Studio",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
